@@ -1,4 +1,4 @@
-import{t as e}from"./address.V8gNcCbX.js";import{t}from"./react.DQwbazD8.js";import{r as n}from"./runner.NbE1NafU.js";import{n as r,r as i,t as a}from"./Shell.tYMXBAyF.js";import{t as o}from"./useClock.B07KE7ZP.js";import{t as s}from"./jsx-runtime.CgW-TI1f.js";var c=t(),l=s(),u={high:`prices = [100, 104, 102, 107]
+import{t as e}from"./address.V8gNcCbX.js";import{t}from"./react.DQwbazD8.js";import{r as n}from"./runner.DXLys99F.js";import{n as r,r as i,t as a}from"./Shell.tYMXBAyF.js";import{t as o}from"./useClock.B07KE7ZP.js";import{t as s}from"./jsx-runtime.CgW-TI1f.js";var c=t(),l=s(),u={high:`prices = [100, 104, 102, 107]
 high = prices[0]
 worst = 0
 for price in prices:
