@@ -1,0 +1,1 @@
+var e=(e,t,n)=>t+Math.floor(e()*(n-t+1)),t=(e,t)=>t[Math.floor(e()*t.length)],n=(e,t=4)=>Math.round(e*10**t)/10**t,r=(e,t)=>{let n=[...t];for(let t=n.length-1;t>0;t--){let r=Math.floor(e()*(t+1));[n[t],n[r]]=[n[r],n[t]]}return n},i=(e,t)=>{let n=r(e,t);return{options:n,answer:n.indexOf(t[0])}};export{r as a,n as i,e as n,t as r,i as t};

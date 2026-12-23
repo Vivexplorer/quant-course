@@ -1,0 +1,1 @@
+var e=e=>`/quant-course`.replace(/\/$/,``)+e;export{e as t};

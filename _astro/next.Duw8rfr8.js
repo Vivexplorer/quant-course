@@ -1,0 +1,1 @@
+function e(e,t){let n=[...t].filter(([t])=>e.some(e=>e.id===t)).sort((e,t)=>t[1].at-e[1].at)[0];if(!n)return e[0]??null;let r=e.findIndex(e=>e.id===n[0]),i=e=>t.get(e.id)?.state!==`done`;return n[1].state===`started`?e[r]:e.slice(r+1).find(i)??e.find(i)??null}export{e as t};

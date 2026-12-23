@@ -1,0 +1,1 @@
+import{t as e}from"./address.V8gNcCbX.js";import{t}from"./react.DQwbazD8.js";var n=t();function r(){let[t,r]=n.useState(null),[i,a]=n.useState(!1),[o,s]=n.useState(0);return n.useEffect(()=>{a(!1),fetch(e(`/course.json`)).then(e=>{if(!e.ok)throw Error(String(e.status));return e.json()}).then(r,()=>a(!0))},[o]),{data:t,failed:i,retry:()=>s(o+1)}}export{r as t};

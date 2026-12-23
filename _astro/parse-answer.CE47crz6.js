@@ -1,0 +1,1 @@
+function e(e){let t=e.trim().replace(/[\u2212\u2013]/g,`-`).replace(/[$\s]/g,``).replace(/,(?=\d{3}(\D|$))/g,``),n=/^(-?(?:\d+\.?\d*|\.\d+)(?:e[+-]?\d+)?)(?:\/(\d+\.?\d*|\.\d+))?(%?)$/i.exec(t);if(!n)return null;let r=Number(n[1])/(n[2]?Number(n[2]):1)*(n[3]?.01:1);return Number.isFinite(r)?r:null}var t=(e,t,n)=>Math.abs(e-t)<=n+1e-12;export{e as n,t};
